@@ -855,7 +855,8 @@ button.btn.gold{background:#8f6e1e; border-color:#8f6e1e}                 /* ch�
 button.btn.gold:hover:not(:disabled){background:#7a5d17; border-color:#7a5d17}
 .nav-g, .tb-lbl{color:#6b7180}                                          /* nhãn nhóm menu: 3,2 → 4,9 */
 .pr-topics-panel label > span:last-child{white-space:nowrap; flex:none}  /* "(7 dạng)" không bẻ thành hai dòng */
-.pr-genlist label a, .pr-gengrp a{display:inline-block; padding:3px 4px; margin:-3px -2px}   /* "chỉ dạng này", "chọn buổi này": vùng bấm lớn hơn, chữ không dời */
+.pr-genlist label a, .pr-gengrp a{display:inline-block; padding:3px 4px; margin:-3px -2px}
+.pr-gengrp .pr-cdk{font-weight:400} .pr-gengrp .pr-cdk a{white-space:nowrap} .pr-gengrp .pr-cdk a.on{font-weight:700; color:var(--ink); background:var(--gold-soft,#f6ecd2); border-radius:4px}   /* V3.70: chỉ một loại câu của chuyên đề */   /* "chỉ dạng này", "chọn buổi này": vùng bấm lớn hơn, chữ không dời */
 @media (max-width:900px){
   /* Xuất đề trên điện thoại: trang phía sau rộng hơn màn hình làm cả màn Xuất đề bị thu nhỏ, cột cài đặt tràn ngang */
   body.pdf-open > *:not(#pdfOverlay){display:none !important}
