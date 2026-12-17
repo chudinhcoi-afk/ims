@@ -102,7 +102,7 @@ tr.total-row td{font-weight:700; background:#fafbfc;}
 .badge{display:inline-block; padding:2px 8px; border-radius:20px; font-size:11px; font-family:sans-serif; font-weight:700;}
 .badge.ok{background:#e2f3e8; color:var(--ok);}
 .badge.warn{background:#fbe9db; color:var(--warn);}
-.tabs4{display:flex; gap:6px; margin-bottom:14px;}
+.tabs4{display:flex; flex-wrap:wrap; gap:6px; margin-bottom:14px;}
 .tabs4 button{font-family:sans-serif; font-size:12.5px; padding:7px 14px; border-radius:6px 6px 0 0; border:1px solid var(--line); border-bottom:none; background:#eef0f4; cursor:pointer; color:var(--ink-soft);}
 .tabs4 button.active{background:#fff; color:var(--ink); font-weight:700; border-color:var(--gold);}
 .gen-row{display:flex; gap:10px; flex-wrap:wrap; margin-bottom:12px;}
@@ -995,6 +995,10 @@ body.ltr-dragb .ltr-kho{outline:2px dashed #b3261e; outline-offset:2px} body.ltr
 .xb-ck{display:flex !important; gap:6px; align-items:center; font-size:12px; margin:0 !important; font-weight:400}
 .xb-mini{font-size:11.5px} .xb-mini a{color:var(--ink-soft)}
 /* phiếu tô trong bản in */
+.mix-seg{display:inline-flex; flex-wrap:wrap; gap:3px; background:#fff; border:1px solid #c9d6cc; border-radius:8px; padding:3px; margin:0 0 6px}
+.mix-seg label{display:flex; align-items:center; padding:5px 10px; border-radius:6px; cursor:pointer; font-size:13px; color:#333; position:relative}
+.mix-seg label.on{background:#1e7a46; color:#fff; font-weight:700}
+.mix-seg input{position:absolute; opacity:0; pointer-events:none}
 .pdf-seg{display:grid; grid-template-columns:repeat(2,1fr); gap:3px; background:rgba(0,0,0,.2); border-radius:8px; padding:3px; margin-bottom:4px}
 .ws-side .pdf-seg label{justify-content:center; padding:5px 2px; font-size:12px; gap:0; text-align:center; cursor:pointer}
 .pdf-seg input{position:absolute; opacity:0; pointer-events:none}
